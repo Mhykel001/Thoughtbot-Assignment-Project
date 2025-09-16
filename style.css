@@ -1,0 +1,403 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#start{
+    border: 1px;
+    border-radius: 30px ;
+    background-color: red;
+    color: white;
+     margin-left: 100px;
+    padding: 15px;
+    font-size: 16px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: "JetBrains Mono", monospace;
+}
+
+
+
+h1:hover{
+    color: orange;
+}
+
+.buttons{
+        border: 2px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-decoration: none;
+    margin: 10px;
+    border-radius: 60px;
+    font-size: 18px;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 700;
+}
+
+.buttons:hover{
+    background-color: orange;
+}
+
+body {
+    background-color:#201313;
+}
+
+#navbars {
+    text-align:   center;
+    margin: 10px;
+    
+}
+
+.nav-item {
+    text-align:   center;
+    margin: 10px;
+    }
+
+#navbars{
+    color: yellow;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 16px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: "JetBrains Mono", monospace;
+}
+
+
+.nav-item {
+    background: transparent;
+    color: #ffffff;
+    border:  #ffffff;
+    padding: 5px 10px;
+    font-size: 16px;
+    ffont-size: 18px;
+    font-family: "JetBrains Mono", monospace;
+    text-decoration: none;
+}
+
+#navbars  #nav-item{
+    color: yellow;
+    text-decoration: none;
+}
+
+
+#Resources {
+    background: transparent;
+    color: #ffffff;
+    border: #ffffff;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-size: 18px;
+    font-family: "JetBrains Mono", monospace;
+}
+
+
+
+#casestudies {
+    color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 16px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: "JetBrains Mono", monospace;
+}
+
+
+
+.heading{
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 80px;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 50px;
+    font-weight: 650px;
+    text-align: left;
+}
+
+
+.paragraph1 {
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 20px;
+    color: white;
+    font-size: 20px;
+    font-weight: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 30.375px;
+}
+
+
+#thoughtbot {
+    color: rgb(192, 161, 10);
+}
+
+.centered-line {
+    width: 60%;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 40px;
+    border: none;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.255);
+
+}
+
+
+#nav2 {
+    text-align: center;
+    margin: 50px;
+    margin-right: 200px;
+}
+
+
+
+.moretopic {
+    color: white;
+    /* padding-left: 30px; */
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 10px;
+    border-radius: 60px;
+    font-size: 18px;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 700;
+}
+
+.moretopic:hover{
+    color: orange;
+}
+
+#tittle{
+    text-decoration: none;
+    color: white;
+    font-size: 31.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    line-height: 37px;
+}
+
+#tittle:hover{
+    color: orange;
+}
+
+
+p{
+    color: white;
+    font-size: 20.20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 300px;
+    margin-right: 500px;
+    margin-top: 10px;
+    font-weight: 50;
+}
+
+#name{
+    color: yellow;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#name:hover{
+    color: orange;
+}
+
+#fields{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 700;
+    
+}
+
+#fields:hover{
+    color: orange;
+}
+
+
+centered-line {
+    width: 60%;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 40px;
+    margin-bottom: 200px;
+    border: none;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.255);
+
+}
+
+
+.tittle{
+    text-decoration: none;
+    margin-top: 200px;
+    color: white;
+    font-size: 31.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    line-height: 37px;
+}
+
+.tittle:hover{
+    color: orange;
+}
+
+.P2{
+    color: white;
+    font-size: 20px;
+    font-weight: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 30.375px;
+}
+
+
+#name{
+    color: yellow;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Lessons{
+     text-decoration: none;
+    margin-top: 200px;
+    color: white;
+    font-size: 31.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    line-height: 37px;
+}
+
+.Lessons:hover{
+    color: orange;
+}
+
+#philosophy{
+    text-decoration: none;
+    margin-top: 200px;
+    color: white;
+    font-size: 31.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    line-height: 37px;
+}
+
+#philosophy:hover{
+    color: orange;
+}
+
+.EuRuKo{
+    text-decoration: none;
+    margin-top: 200px;
+    color: white;
+    font-size: 31.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    line-height: 37px;
+}
+
+
+.EuRuKo:hover{
+    color: orange;
+}
+
+#AIwork{
+    text-decoration: none;
+    margin-top: 200px;
+    color: white;
+    font-size: 31.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    line-height: 37px;
+}
+
+#AIwork:hover{
+    color: orange;
+}
+
+.conference{
+    text-decoration: none;
+    margin-top: 200px;
+    color: white;
+    font-size: 31.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    line-height: 37px;  
+}
+
+.conference:hover{
+    color: orange;
+}
+
+
+#chatgpt{
+    text-decoration: none;
+    margin-top: 200px;
+    color: white;
+    font-size: 31.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    line-height: 37px;  
+}
+
+
+#chatgpt:hover{
+    color: orange;
+}
+
+
+#number ul{
+    color: white;
+    font-size: 20.20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 300px;
+    margin-right: 500px;
+    margin-top: 10px;
+    font-weight: 50;
+    text-decoration: none ;
+    display: flex;
+    text-align: center;
+    flex-direction: row;
+    gap: 20px;
+}
+
+#number ul li{
+    list-style: none;
+
+
+}
+
+#number ul li a{
+    color: white;
+}
+
+#number{
+    margin-left: 350px;
+    padding: 50px;
+}
+
+#number ul  #one{
+    color: yellow;
+    text-decoration: none;
+}
+
+#number ul  #dots{
+
+    text-decoration: none;
+}
